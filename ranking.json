@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-28 09:39:03",
+  "updated": "2026-12-28 09:39:36",
   "users": [
     {
       "name": "◆O0nFI.Do0oo0",
       "trip": "◆O0nFI.Do0oo0",
-      "money": 1580,
+      "money": 1760,
       "bank": 0,
       "loan": 0,
       "prestige": 0,
-      "fish": 2,
+      "fish": 3,
       "mine": 0,
       "hunt": 0,
       "title": "",
@@ -44,25 +44,10 @@
       "kenoWins": 0,
       "pokerGames": 0,
       "pokerWins": 0,
-      "totalAssets": 1580
+      "totalAssets": 1760
     }
   ],
   "stockRankingHistory": [
-    {
-      "time": 1798281703,
-      "updated": "2026-12-26 19:41:43",
-      "rows": []
-    },
-    {
-      "time": 1798281703,
-      "updated": "2026-12-26 19:41:43",
-      "rows": []
-    },
-    {
-      "time": 1798281736,
-      "updated": "2026-12-26 19:42:16",
-      "rows": []
-    },
     {
       "time": 1798281736,
       "updated": "2026-12-26 19:42:16",
@@ -1127,6 +1112,45 @@
           "stockAssets": 0
         }
       ]
+    },
+    {
+      "time": 1798418348,
+      "updated": "2026-12-28 09:39:08",
+      "rows": [
+        {
+          "uid": "◆O0nFI.Do0oo0|◆O0nFI.Do0oo0",
+          "name": "◆O0nFI.Do0oo0",
+          "trip": "◆O0nFI.Do0oo0",
+          "label": "◆O0nFI.Do0oo0：◆O0nFI.Do0oo0",
+          "stockAssets": 0
+        }
+      ]
+    },
+    {
+      "time": 1798418376,
+      "updated": "2026-12-28 09:39:36",
+      "rows": [
+        {
+          "uid": "◆O0nFI.Do0oo0|◆O0nFI.Do0oo0",
+          "name": "◆O0nFI.Do0oo0",
+          "trip": "◆O0nFI.Do0oo0",
+          "label": "◆O0nFI.Do0oo0：◆O0nFI.Do0oo0",
+          "stockAssets": 0
+        }
+      ]
+    },
+    {
+      "time": 1798418376,
+      "updated": "2026-12-28 09:39:36",
+      "rows": [
+        {
+          "uid": "◆O0nFI.Do0oo0|◆O0nFI.Do0oo0",
+          "name": "◆O0nFI.Do0oo0",
+          "trip": "◆O0nFI.Do0oo0",
+          "label": "◆O0nFI.Do0oo0：◆O0nFI.Do0oo0",
+          "stockAssets": 0
+        }
+      ]
     }
   ],
   "rankings": {
@@ -1134,11 +1158,11 @@
       {
         "name": "◆O0nFI.Do0oo0",
         "trip": "◆O0nFI.Do0oo0",
-        "money": 1580,
+        "money": 1760,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
-        "fish": 2,
+        "fish": 3,
         "mine": 0,
         "hunt": 0,
         "title": "",
@@ -1174,18 +1198,18 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 1580
+        "totalAssets": 1760
       }
     ],
     "bank": [
       {
         "name": "◆O0nFI.Do0oo0",
         "trip": "◆O0nFI.Do0oo0",
-        "money": 1580,
+        "money": 1760,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
-        "fish": 2,
+        "fish": 3,
         "mine": 0,
         "hunt": 0,
         "title": "",
@@ -1221,18 +1245,18 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 1580
+        "totalAssets": 1760
       }
     ],
     "stockAssets": [
       {
         "name": "◆O0nFI.Do0oo0",
         "trip": "◆O0nFI.Do0oo0",
-        "money": 1580,
+        "money": 1760,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
-        "fish": 2,
+        "fish": 3,
         "mine": 0,
         "hunt": 0,
         "title": "",
@@ -1268,18 +1292,18 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 1580
+        "totalAssets": 1760
       }
     ],
     "totalAssets": [
       {
         "name": "◆O0nFI.Do0oo0",
         "trip": "◆O0nFI.Do0oo0",
-        "money": 1580,
+        "money": 1760,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
-        "fish": 2,
+        "fish": 3,
         "mine": 0,
         "hunt": 0,
         "title": "",
@@ -1315,18 +1339,18 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 1580
+        "totalAssets": 1760
       }
     ],
     "prestige": [
       {
         "name": "◆O0nFI.Do0oo0",
         "trip": "◆O0nFI.Do0oo0",
-        "money": 1580,
+        "money": 1760,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
-        "fish": 2,
+        "fish": 3,
         "mine": 0,
         "hunt": 0,
         "title": "",
@@ -1362,18 +1386,18 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 1580
+        "totalAssets": 1760
       }
     ],
     "fish": [
       {
         "name": "◆O0nFI.Do0oo0",
         "trip": "◆O0nFI.Do0oo0",
-        "money": 1580,
+        "money": 1760,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
-        "fish": 2,
+        "fish": 3,
         "mine": 0,
         "hunt": 0,
         "title": "",
@@ -1409,18 +1433,18 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 1580
+        "totalAssets": 1760
       }
     ],
     "mine": [
       {
         "name": "◆O0nFI.Do0oo0",
         "trip": "◆O0nFI.Do0oo0",
-        "money": 1580,
+        "money": 1760,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
-        "fish": 2,
+        "fish": 3,
         "mine": 0,
         "hunt": 0,
         "title": "",
@@ -1456,18 +1480,18 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 1580
+        "totalAssets": 1760
       }
     ],
     "hunt": [
       {
         "name": "◆O0nFI.Do0oo0",
         "trip": "◆O0nFI.Do0oo0",
-        "money": 1580,
+        "money": 1760,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
-        "fish": 2,
+        "fish": 3,
         "mine": 0,
         "hunt": 0,
         "title": "",
@@ -1503,18 +1527,18 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 1580
+        "totalAssets": 1760
       }
     ],
     "level": [
       {
         "name": "◆O0nFI.Do0oo0",
         "trip": "◆O0nFI.Do0oo0",
-        "money": 1580,
+        "money": 1760,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
-        "fish": 2,
+        "fish": 3,
         "mine": 0,
         "hunt": 0,
         "title": "",
@@ -1550,18 +1574,18 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 1580
+        "totalAssets": 1760
       }
     ],
     "jobLevel": [
       {
         "name": "◆O0nFI.Do0oo0",
         "trip": "◆O0nFI.Do0oo0",
-        "money": 1580,
+        "money": 1760,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
-        "fish": 2,
+        "fish": 3,
         "mine": 0,
         "hunt": 0,
         "title": "",
@@ -1597,18 +1621,18 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 1580
+        "totalAssets": 1760
       }
     ],
     "casinoProfit": [
       {
         "name": "◆O0nFI.Do0oo0",
         "trip": "◆O0nFI.Do0oo0",
-        "money": 1580,
+        "money": 1760,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
-        "fish": 2,
+        "fish": 3,
         "mine": 0,
         "hunt": 0,
         "title": "",
@@ -1644,18 +1668,18 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 1580
+        "totalAssets": 1760
       }
     ],
     "casinoGames": [
       {
         "name": "◆O0nFI.Do0oo0",
         "trip": "◆O0nFI.Do0oo0",
-        "money": 1580,
+        "money": 1760,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
-        "fish": 2,
+        "fish": 3,
         "mine": 0,
         "hunt": 0,
         "title": "",
@@ -1691,18 +1715,18 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 1580
+        "totalAssets": 1760
       }
     ],
     "casinoWins": [
       {
         "name": "◆O0nFI.Do0oo0",
         "trip": "◆O0nFI.Do0oo0",
-        "money": 1580,
+        "money": 1760,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
-        "fish": 2,
+        "fish": 3,
         "mine": 0,
         "hunt": 0,
         "title": "",
@@ -1738,18 +1762,18 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 1580
+        "totalAssets": 1760
       }
     ],
     "casinoWinRate": [
       {
         "name": "◆O0nFI.Do0oo0",
         "trip": "◆O0nFI.Do0oo0",
-        "money": 1580,
+        "money": 1760,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
-        "fish": 2,
+        "fish": 3,
         "mine": 0,
         "hunt": 0,
         "title": "",
@@ -1785,18 +1809,18 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 1580
+        "totalAssets": 1760
       }
     ],
     "casinoWagered": [
       {
         "name": "◆O0nFI.Do0oo0",
         "trip": "◆O0nFI.Do0oo0",
-        "money": 1580,
+        "money": 1760,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
-        "fish": 2,
+        "fish": 3,
         "mine": 0,
         "hunt": 0,
         "title": "",
@@ -1832,18 +1856,18 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 1580
+        "totalAssets": 1760
       }
     ],
     "blackjackWins": [
       {
         "name": "◆O0nFI.Do0oo0",
         "trip": "◆O0nFI.Do0oo0",
-        "money": 1580,
+        "money": 1760,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
-        "fish": 2,
+        "fish": 3,
         "mine": 0,
         "hunt": 0,
         "title": "",
@@ -1879,18 +1903,18 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 1580
+        "totalAssets": 1760
       }
     ],
     "rouletteWins": [
       {
         "name": "◆O0nFI.Do0oo0",
         "trip": "◆O0nFI.Do0oo0",
-        "money": 1580,
+        "money": 1760,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
-        "fish": 2,
+        "fish": 3,
         "mine": 0,
         "hunt": 0,
         "title": "",
@@ -1926,18 +1950,18 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 1580
+        "totalAssets": 1760
       }
     ],
     "slotWins": [
       {
         "name": "◆O0nFI.Do0oo0",
         "trip": "◆O0nFI.Do0oo0",
-        "money": 1580,
+        "money": 1760,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
-        "fish": 2,
+        "fish": 3,
         "mine": 0,
         "hunt": 0,
         "title": "",
@@ -1973,18 +1997,18 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 1580
+        "totalAssets": 1760
       }
     ],
     "crashBest": [
       {
         "name": "◆O0nFI.Do0oo0",
         "trip": "◆O0nFI.Do0oo0",
-        "money": 1580,
+        "money": 1760,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
-        "fish": 2,
+        "fish": 3,
         "mine": 0,
         "hunt": 0,
         "title": "",
@@ -2020,18 +2044,18 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 1580
+        "totalAssets": 1760
       }
     ],
     "highlowWins": [
       {
         "name": "◆O0nFI.Do0oo0",
         "trip": "◆O0nFI.Do0oo0",
-        "money": 1580,
+        "money": 1760,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
-        "fish": 2,
+        "fish": 3,
         "mine": 0,
         "hunt": 0,
         "title": "",
@@ -2067,18 +2091,18 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 1580
+        "totalAssets": 1760
       }
     ],
     "baccaratWins": [
       {
         "name": "◆O0nFI.Do0oo0",
         "trip": "◆O0nFI.Do0oo0",
-        "money": 1580,
+        "money": 1760,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
-        "fish": 2,
+        "fish": 3,
         "mine": 0,
         "hunt": 0,
         "title": "",
@@ -2114,18 +2138,18 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 1580
+        "totalAssets": 1760
       }
     ],
     "pokerWins": [
       {
         "name": "◆O0nFI.Do0oo0",
         "trip": "◆O0nFI.Do0oo0",
-        "money": 1580,
+        "money": 1760,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
-        "fish": 2,
+        "fish": 3,
         "mine": 0,
         "hunt": 0,
         "title": "",
@@ -2161,18 +2185,18 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 1580
+        "totalAssets": 1760
       }
     ],
     "stockCount": [
       {
         "name": "◆O0nFI.Do0oo0",
         "trip": "◆O0nFI.Do0oo0",
-        "money": 1580,
+        "money": 1760,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
-        "fish": 2,
+        "fish": 3,
         "mine": 0,
         "hunt": 0,
         "title": "",
@@ -2208,18 +2232,18 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 1580
+        "totalAssets": 1760
       }
     ],
     "shortAssets": [
       {
         "name": "◆O0nFI.Do0oo0",
         "trip": "◆O0nFI.Do0oo0",
-        "money": 1580,
+        "money": 1760,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
-        "fish": 2,
+        "fish": 3,
         "mine": 0,
         "hunt": 0,
         "title": "",
@@ -2255,18 +2279,18 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 1580
+        "totalAssets": 1760
       }
     ],
     "stockRealizedProfit": [
       {
         "name": "◆O0nFI.Do0oo0",
         "trip": "◆O0nFI.Do0oo0",
-        "money": 1580,
+        "money": 1760,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
-        "fish": 2,
+        "fish": 3,
         "mine": 0,
         "hunt": 0,
         "title": "",
@@ -2302,18 +2326,18 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 1580
+        "totalAssets": 1760
       }
     ],
     "stockDividends": [
       {
         "name": "◆O0nFI.Do0oo0",
         "trip": "◆O0nFI.Do0oo0",
-        "money": 1580,
+        "money": 1760,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
-        "fish": 2,
+        "fish": 3,
         "mine": 0,
         "hunt": 0,
         "title": "",
@@ -2349,18 +2373,18 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 1580
+        "totalAssets": 1760
       }
     ],
     "titleCount": [
       {
         "name": "◆O0nFI.Do0oo0",
         "trip": "◆O0nFI.Do0oo0",
-        "money": 1580,
+        "money": 1760,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
-        "fish": 2,
+        "fish": 3,
         "mine": 0,
         "hunt": 0,
         "title": "",
@@ -2396,18 +2420,18 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 1580
+        "totalAssets": 1760
       }
     ],
     "collection": [
       {
         "name": "◆O0nFI.Do0oo0",
         "trip": "◆O0nFI.Do0oo0",
-        "money": 1580,
+        "money": 1760,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
-        "fish": 2,
+        "fish": 3,
         "mine": 0,
         "hunt": 0,
         "title": "",
@@ -2443,18 +2467,18 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 1580
+        "totalAssets": 1760
       }
     ],
     "debt": [
       {
         "name": "◆O0nFI.Do0oo0",
         "trip": "◆O0nFI.Do0oo0",
-        "money": 1580,
+        "money": 1760,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
-        "fish": 2,
+        "fish": 3,
         "mine": 0,
         "hunt": 0,
         "title": "",
@@ -2490,7 +2514,7 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 1580
+        "totalAssets": 1760
       }
     ]
   }
