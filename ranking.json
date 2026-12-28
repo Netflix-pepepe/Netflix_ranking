@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 09:52:09",
+  "updated": "2026-12-28 09:52:43",
   "users": [
     {
       "name": "◆REVENGE2oPR4",
@@ -93,16 +93,6 @@
     }
   ],
   "stockRankingHistory": [
-    {
-      "time": 1798411498,
-      "updated": "2026-12-28 07:44:58",
-      "rows": []
-    },
-    {
-      "time": 1798411530,
-      "updated": "2026-12-28 07:45:30",
-      "rows": []
-    },
     {
       "time": 1798411530,
       "updated": "2026-12-28 07:45:30",
@@ -2011,6 +2001,46 @@
     {
       "time": 1798419129,
       "updated": "2026-12-28 09:52:09",
+      "rows": [
+        {
+          "uid": "◆REVENGE2oPR4|◆REVENGE2oPR4",
+          "name": "◆REVENGE2oPR4",
+          "trip": "◆REVENGE2oPR4",
+          "label": "◆REVENGE2oPR4：◆REVENGE2oPR4",
+          "stockAssets": 0
+        },
+        {
+          "uid": "◆O0nFI.Do0oo0|◆O0nFI.Do0oo0",
+          "name": "◆O0nFI.Do0oo0",
+          "trip": "◆O0nFI.Do0oo0",
+          "label": "◆O0nFI.Do0oo0：◆O0nFI.Do0oo0",
+          "stockAssets": 0
+        }
+      ]
+    },
+    {
+      "time": 1798419162,
+      "updated": "2026-12-28 09:52:42",
+      "rows": [
+        {
+          "uid": "◆REVENGE2oPR4|◆REVENGE2oPR4",
+          "name": "◆REVENGE2oPR4",
+          "trip": "◆REVENGE2oPR4",
+          "label": "◆REVENGE2oPR4：◆REVENGE2oPR4",
+          "stockAssets": 0
+        },
+        {
+          "uid": "◆O0nFI.Do0oo0|◆O0nFI.Do0oo0",
+          "name": "◆O0nFI.Do0oo0",
+          "trip": "◆O0nFI.Do0oo0",
+          "label": "◆O0nFI.Do0oo0：◆O0nFI.Do0oo0",
+          "stockAssets": 0
+        }
+      ]
+    },
+    {
+      "time": 1798419163,
+      "updated": "2026-12-28 09:52:43",
       "rows": [
         {
           "uid": "◆REVENGE2oPR4|◆REVENGE2oPR4",
