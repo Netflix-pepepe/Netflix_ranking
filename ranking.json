@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 10:45:53",
+  "updated": "2026-12-28 10:46:28",
   "users": [
     {
       "name": "◆REVENGE2oPR4",
@@ -93,66 +93,6 @@
     }
   ],
   "stockRankingHistory": [
-    {
-      "time": 1798419177,
-      "updated": "2026-12-28 09:52:57",
-      "rows": [
-        {
-          "uid": "◆REVENGE2oPR4|◆REVENGE2oPR4",
-          "name": "◆REVENGE2oPR4",
-          "trip": "◆REVENGE2oPR4",
-          "label": "◆REVENGE2oPR4：◆REVENGE2oPR4",
-          "stockAssets": 0
-        },
-        {
-          "uid": "◆O0nFI.Do0oo0|◆O0nFI.Do0oo0",
-          "name": "◆O0nFI.Do0oo0",
-          "trip": "◆O0nFI.Do0oo0",
-          "label": "◆O0nFI.Do0oo0：◆O0nFI.Do0oo0",
-          "stockAssets": 0
-        }
-      ]
-    },
-    {
-      "time": 1798419196,
-      "updated": "2026-12-28 09:53:16",
-      "rows": [
-        {
-          "uid": "◆REVENGE2oPR4|◆REVENGE2oPR4",
-          "name": "◆REVENGE2oPR4",
-          "trip": "◆REVENGE2oPR4",
-          "label": "◆REVENGE2oPR4：◆REVENGE2oPR4",
-          "stockAssets": 0
-        },
-        {
-          "uid": "◆O0nFI.Do0oo0|◆O0nFI.Do0oo0",
-          "name": "◆O0nFI.Do0oo0",
-          "trip": "◆O0nFI.Do0oo0",
-          "label": "◆O0nFI.Do0oo0：◆O0nFI.Do0oo0",
-          "stockAssets": 0
-        }
-      ]
-    },
-    {
-      "time": 1798419196,
-      "updated": "2026-12-28 09:53:16",
-      "rows": [
-        {
-          "uid": "◆REVENGE2oPR4|◆REVENGE2oPR4",
-          "name": "◆REVENGE2oPR4",
-          "trip": "◆REVENGE2oPR4",
-          "label": "◆REVENGE2oPR4：◆REVENGE2oPR4",
-          "stockAssets": 0
-        },
-        {
-          "uid": "◆O0nFI.Do0oo0|◆O0nFI.Do0oo0",
-          "name": "◆O0nFI.Do0oo0",
-          "trip": "◆O0nFI.Do0oo0",
-          "label": "◆O0nFI.Do0oo0：◆O0nFI.Do0oo0",
-          "stockAssets": 0
-        }
-      ]
-    },
     {
       "time": 1798419229,
       "updated": "2026-12-28 09:53:49",
@@ -4076,6 +4016,66 @@
     {
       "time": 1798422353,
       "updated": "2026-12-28 10:45:53",
+      "rows": [
+        {
+          "uid": "◆REVENGE2oPR4|◆REVENGE2oPR4",
+          "name": "◆REVENGE2oPR4",
+          "trip": "◆REVENGE2oPR4",
+          "label": "◆REVENGE2oPR4：◆REVENGE2oPR4",
+          "stockAssets": 0
+        },
+        {
+          "uid": "◆O0nFI.Do0oo0|◆O0nFI.Do0oo0",
+          "name": "◆O0nFI.Do0oo0",
+          "trip": "◆O0nFI.Do0oo0",
+          "label": "◆O0nFI.Do0oo0：◆O0nFI.Do0oo0",
+          "stockAssets": 0
+        }
+      ]
+    },
+    {
+      "time": 1798422381,
+      "updated": "2026-12-28 10:46:21",
+      "rows": [
+        {
+          "uid": "◆REVENGE2oPR4|◆REVENGE2oPR4",
+          "name": "◆REVENGE2oPR4",
+          "trip": "◆REVENGE2oPR4",
+          "label": "◆REVENGE2oPR4：◆REVENGE2oPR4",
+          "stockAssets": 0
+        },
+        {
+          "uid": "◆O0nFI.Do0oo0|◆O0nFI.Do0oo0",
+          "name": "◆O0nFI.Do0oo0",
+          "trip": "◆O0nFI.Do0oo0",
+          "label": "◆O0nFI.Do0oo0：◆O0nFI.Do0oo0",
+          "stockAssets": 0
+        }
+      ]
+    },
+    {
+      "time": 1798422388,
+      "updated": "2026-12-28 10:46:28",
+      "rows": [
+        {
+          "uid": "◆REVENGE2oPR4|◆REVENGE2oPR4",
+          "name": "◆REVENGE2oPR4",
+          "trip": "◆REVENGE2oPR4",
+          "label": "◆REVENGE2oPR4：◆REVENGE2oPR4",
+          "stockAssets": 0
+        },
+        {
+          "uid": "◆O0nFI.Do0oo0|◆O0nFI.Do0oo0",
+          "name": "◆O0nFI.Do0oo0",
+          "trip": "◆O0nFI.Do0oo0",
+          "label": "◆O0nFI.Do0oo0：◆O0nFI.Do0oo0",
+          "stockAssets": 0
+        }
+      ]
+    },
+    {
+      "time": 1798422388,
+      "updated": "2026-12-28 10:46:28",
       "rows": [
         {
           "uid": "◆REVENGE2oPR4|◆REVENGE2oPR4",
