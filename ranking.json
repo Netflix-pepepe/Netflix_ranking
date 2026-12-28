@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 09:45:35",
+  "updated": "2026-12-28 09:46:07",
   "users": [
     {
       "name": "◆O0nFI.Do0oo0",
@@ -48,16 +48,6 @@
     }
   ],
   "stockRankingHistory": [
-    {
-      "time": 1798410850,
-      "updated": "2026-12-28 07:34:10",
-      "rows": []
-    },
-    {
-      "time": 1798410850,
-      "updated": "2026-12-28 07:34:10",
-      "rows": []
-    },
     {
       "time": 1798410882,
       "updated": "2026-12-28 07:34:42",
@@ -1374,6 +1364,32 @@
     {
       "time": 1798418735,
       "updated": "2026-12-28 09:45:35",
+      "rows": [
+        {
+          "uid": "◆O0nFI.Do0oo0|◆O0nFI.Do0oo0",
+          "name": "◆O0nFI.Do0oo0",
+          "trip": "◆O0nFI.Do0oo0",
+          "label": "◆O0nFI.Do0oo0：◆O0nFI.Do0oo0",
+          "stockAssets": 0
+        }
+      ]
+    },
+    {
+      "time": 1798418767,
+      "updated": "2026-12-28 09:46:07",
+      "rows": [
+        {
+          "uid": "◆O0nFI.Do0oo0|◆O0nFI.Do0oo0",
+          "name": "◆O0nFI.Do0oo0",
+          "trip": "◆O0nFI.Do0oo0",
+          "label": "◆O0nFI.Do0oo0：◆O0nFI.Do0oo0",
+          "stockAssets": 0
+        }
+      ]
+    },
+    {
+      "time": 1798418767,
+      "updated": "2026-12-28 09:46:07",
       "rows": [
         {
           "uid": "◆O0nFI.Do0oo0|◆O0nFI.Do0oo0",
