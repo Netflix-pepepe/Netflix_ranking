@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-28 09:48:18",
+  "updated": "2026-12-28 09:48:51",
   "users": [
     {
       "name": "◆REVENGE2oPR4",
       "trip": "◆REVENGE2oPR4",
-      "money": 350,
+      "money": 1350,
       "bank": 0,
       "loan": 0,
       "prestige": 0,
       "fish": 0,
       "mine": 1,
-      "hunt": 1,
+      "hunt": 2,
       "title": "",
       "stockAssets": 0,
       "level": 0,
@@ -44,7 +44,7 @@
       "kenoWins": 0,
       "pokerGames": 0,
       "pokerWins": 0,
-      "totalAssets": 350
+      "totalAssets": 1350
     },
     {
       "name": "◆O0nFI.Do0oo0",
@@ -93,36 +93,6 @@
     }
   ],
   "stockRankingHistory": [
-    {
-      "time": 1798411109,
-      "updated": "2026-12-28 07:38:29",
-      "rows": []
-    },
-    {
-      "time": 1798411109,
-      "updated": "2026-12-28 07:38:29",
-      "rows": []
-    },
-    {
-      "time": 1798411141,
-      "updated": "2026-12-28 07:39:01",
-      "rows": []
-    },
-    {
-      "time": 1798411141,
-      "updated": "2026-12-28 07:39:01",
-      "rows": []
-    },
-    {
-      "time": 1798411174,
-      "updated": "2026-12-28 07:39:34",
-      "rows": []
-    },
-    {
-      "time": 1798411174,
-      "updated": "2026-12-28 07:39:34",
-      "rows": []
-    },
     {
       "time": 1798411199,
       "updated": "2026-12-28 07:39:59",
@@ -1622,6 +1592,126 @@
           "stockAssets": 0
         }
       ]
+    },
+    {
+      "time": 1798418899,
+      "updated": "2026-12-28 09:48:19",
+      "rows": [
+        {
+          "uid": "◆REVENGE2oPR4|◆REVENGE2oPR4",
+          "name": "◆REVENGE2oPR4",
+          "trip": "◆REVENGE2oPR4",
+          "label": "◆REVENGE2oPR4：◆REVENGE2oPR4",
+          "stockAssets": 0
+        },
+        {
+          "uid": "◆O0nFI.Do0oo0|◆O0nFI.Do0oo0",
+          "name": "◆O0nFI.Do0oo0",
+          "trip": "◆O0nFI.Do0oo0",
+          "label": "◆O0nFI.Do0oo0：◆O0nFI.Do0oo0",
+          "stockAssets": 0
+        }
+      ]
+    },
+    {
+      "time": 1798418907,
+      "updated": "2026-12-28 09:48:27",
+      "rows": [
+        {
+          "uid": "◆REVENGE2oPR4|◆REVENGE2oPR4",
+          "name": "◆REVENGE2oPR4",
+          "trip": "◆REVENGE2oPR4",
+          "label": "◆REVENGE2oPR4：◆REVENGE2oPR4",
+          "stockAssets": 0
+        },
+        {
+          "uid": "◆O0nFI.Do0oo0|◆O0nFI.Do0oo0",
+          "name": "◆O0nFI.Do0oo0",
+          "trip": "◆O0nFI.Do0oo0",
+          "label": "◆O0nFI.Do0oo0：◆O0nFI.Do0oo0",
+          "stockAssets": 0
+        }
+      ]
+    },
+    {
+      "time": 1798418909,
+      "updated": "2026-12-28 09:48:29",
+      "rows": [
+        {
+          "uid": "◆REVENGE2oPR4|◆REVENGE2oPR4",
+          "name": "◆REVENGE2oPR4",
+          "trip": "◆REVENGE2oPR4",
+          "label": "◆REVENGE2oPR4：◆REVENGE2oPR4",
+          "stockAssets": 0
+        },
+        {
+          "uid": "◆O0nFI.Do0oo0|◆O0nFI.Do0oo0",
+          "name": "◆O0nFI.Do0oo0",
+          "trip": "◆O0nFI.Do0oo0",
+          "label": "◆O0nFI.Do0oo0：◆O0nFI.Do0oo0",
+          "stockAssets": 0
+        }
+      ]
+    },
+    {
+      "time": 1798418922,
+      "updated": "2026-12-28 09:48:42",
+      "rows": [
+        {
+          "uid": "◆REVENGE2oPR4|◆REVENGE2oPR4",
+          "name": "◆REVENGE2oPR4",
+          "trip": "◆REVENGE2oPR4",
+          "label": "◆REVENGE2oPR4：◆REVENGE2oPR4",
+          "stockAssets": 0
+        },
+        {
+          "uid": "◆O0nFI.Do0oo0|◆O0nFI.Do0oo0",
+          "name": "◆O0nFI.Do0oo0",
+          "trip": "◆O0nFI.Do0oo0",
+          "label": "◆O0nFI.Do0oo0：◆O0nFI.Do0oo0",
+          "stockAssets": 0
+        }
+      ]
+    },
+    {
+      "time": 1798418931,
+      "updated": "2026-12-28 09:48:51",
+      "rows": [
+        {
+          "uid": "◆REVENGE2oPR4|◆REVENGE2oPR4",
+          "name": "◆REVENGE2oPR4",
+          "trip": "◆REVENGE2oPR4",
+          "label": "◆REVENGE2oPR4：◆REVENGE2oPR4",
+          "stockAssets": 0
+        },
+        {
+          "uid": "◆O0nFI.Do0oo0|◆O0nFI.Do0oo0",
+          "name": "◆O0nFI.Do0oo0",
+          "trip": "◆O0nFI.Do0oo0",
+          "label": "◆O0nFI.Do0oo0：◆O0nFI.Do0oo0",
+          "stockAssets": 0
+        }
+      ]
+    },
+    {
+      "time": 1798418931,
+      "updated": "2026-12-28 09:48:51",
+      "rows": [
+        {
+          "uid": "◆REVENGE2oPR4|◆REVENGE2oPR4",
+          "name": "◆REVENGE2oPR4",
+          "trip": "◆REVENGE2oPR4",
+          "label": "◆REVENGE2oPR4：◆REVENGE2oPR4",
+          "stockAssets": 0
+        },
+        {
+          "uid": "◆O0nFI.Do0oo0|◆O0nFI.Do0oo0",
+          "name": "◆O0nFI.Do0oo0",
+          "trip": "◆O0nFI.Do0oo0",
+          "label": "◆O0nFI.Do0oo0：◆O0nFI.Do0oo0",
+          "stockAssets": 0
+        }
+      ]
     }
   ],
   "rankings": {
@@ -1674,13 +1764,13 @@
       {
         "name": "◆REVENGE2oPR4",
         "trip": "◆REVENGE2oPR4",
-        "money": 350,
+        "money": 1350,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
         "fish": 0,
         "mine": 1,
-        "hunt": 1,
+        "hunt": 2,
         "title": "",
         "stockAssets": 0,
         "level": 0,
@@ -1714,20 +1804,20 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 350
+        "totalAssets": 1350
       }
     ],
     "bank": [
       {
         "name": "◆REVENGE2oPR4",
         "trip": "◆REVENGE2oPR4",
-        "money": 350,
+        "money": 1350,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
         "fish": 0,
         "mine": 1,
-        "hunt": 1,
+        "hunt": 2,
         "title": "",
         "stockAssets": 0,
         "level": 0,
@@ -1761,7 +1851,7 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 350
+        "totalAssets": 1350
       },
       {
         "name": "◆O0nFI.Do0oo0",
@@ -1813,13 +1903,13 @@
       {
         "name": "◆REVENGE2oPR4",
         "trip": "◆REVENGE2oPR4",
-        "money": 350,
+        "money": 1350,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
         "fish": 0,
         "mine": 1,
-        "hunt": 1,
+        "hunt": 2,
         "title": "",
         "stockAssets": 0,
         "level": 0,
@@ -1853,7 +1943,7 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 350
+        "totalAssets": 1350
       },
       {
         "name": "◆O0nFI.Do0oo0",
@@ -1950,13 +2040,13 @@
       {
         "name": "◆REVENGE2oPR4",
         "trip": "◆REVENGE2oPR4",
-        "money": 350,
+        "money": 1350,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
         "fish": 0,
         "mine": 1,
-        "hunt": 1,
+        "hunt": 2,
         "title": "",
         "stockAssets": 0,
         "level": 0,
@@ -1990,20 +2080,20 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 350
+        "totalAssets": 1350
       }
     ],
     "prestige": [
       {
         "name": "◆REVENGE2oPR4",
         "trip": "◆REVENGE2oPR4",
-        "money": 350,
+        "money": 1350,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
         "fish": 0,
         "mine": 1,
-        "hunt": 1,
+        "hunt": 2,
         "title": "",
         "stockAssets": 0,
         "level": 0,
@@ -2037,7 +2127,7 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 350
+        "totalAssets": 1350
       },
       {
         "name": "◆O0nFI.Do0oo0",
@@ -2134,13 +2224,13 @@
       {
         "name": "◆REVENGE2oPR4",
         "trip": "◆REVENGE2oPR4",
-        "money": 350,
+        "money": 1350,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
         "fish": 0,
         "mine": 1,
-        "hunt": 1,
+        "hunt": 2,
         "title": "",
         "stockAssets": 0,
         "level": 0,
@@ -2174,20 +2264,20 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 350
+        "totalAssets": 1350
       }
     ],
     "mine": [
       {
         "name": "◆REVENGE2oPR4",
         "trip": "◆REVENGE2oPR4",
-        "money": 350,
+        "money": 1350,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
         "fish": 0,
         "mine": 1,
-        "hunt": 1,
+        "hunt": 2,
         "title": "",
         "stockAssets": 0,
         "level": 0,
@@ -2221,7 +2311,7 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 350
+        "totalAssets": 1350
       },
       {
         "name": "◆O0nFI.Do0oo0",
@@ -2273,13 +2363,13 @@
       {
         "name": "◆REVENGE2oPR4",
         "trip": "◆REVENGE2oPR4",
-        "money": 350,
+        "money": 1350,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
         "fish": 0,
         "mine": 1,
-        "hunt": 1,
+        "hunt": 2,
         "title": "",
         "stockAssets": 0,
         "level": 0,
@@ -2313,7 +2403,7 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 350
+        "totalAssets": 1350
       },
       {
         "name": "◆O0nFI.Do0oo0",
@@ -2365,13 +2455,13 @@
       {
         "name": "◆REVENGE2oPR4",
         "trip": "◆REVENGE2oPR4",
-        "money": 350,
+        "money": 1350,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
         "fish": 0,
         "mine": 1,
-        "hunt": 1,
+        "hunt": 2,
         "title": "",
         "stockAssets": 0,
         "level": 0,
@@ -2405,7 +2495,7 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 350
+        "totalAssets": 1350
       },
       {
         "name": "◆O0nFI.Do0oo0",
@@ -2457,13 +2547,13 @@
       {
         "name": "◆REVENGE2oPR4",
         "trip": "◆REVENGE2oPR4",
-        "money": 350,
+        "money": 1350,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
         "fish": 0,
         "mine": 1,
-        "hunt": 1,
+        "hunt": 2,
         "title": "",
         "stockAssets": 0,
         "level": 0,
@@ -2497,7 +2587,7 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 350
+        "totalAssets": 1350
       },
       {
         "name": "◆O0nFI.Do0oo0",
@@ -2549,13 +2639,13 @@
       {
         "name": "◆REVENGE2oPR4",
         "trip": "◆REVENGE2oPR4",
-        "money": 350,
+        "money": 1350,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
         "fish": 0,
         "mine": 1,
-        "hunt": 1,
+        "hunt": 2,
         "title": "",
         "stockAssets": 0,
         "level": 0,
@@ -2589,7 +2679,7 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 350
+        "totalAssets": 1350
       },
       {
         "name": "◆O0nFI.Do0oo0",
@@ -2641,13 +2731,13 @@
       {
         "name": "◆REVENGE2oPR4",
         "trip": "◆REVENGE2oPR4",
-        "money": 350,
+        "money": 1350,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
         "fish": 0,
         "mine": 1,
-        "hunt": 1,
+        "hunt": 2,
         "title": "",
         "stockAssets": 0,
         "level": 0,
@@ -2681,7 +2771,7 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 350
+        "totalAssets": 1350
       },
       {
         "name": "◆O0nFI.Do0oo0",
@@ -2733,13 +2823,13 @@
       {
         "name": "◆REVENGE2oPR4",
         "trip": "◆REVENGE2oPR4",
-        "money": 350,
+        "money": 1350,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
         "fish": 0,
         "mine": 1,
-        "hunt": 1,
+        "hunt": 2,
         "title": "",
         "stockAssets": 0,
         "level": 0,
@@ -2773,7 +2863,7 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 350
+        "totalAssets": 1350
       },
       {
         "name": "◆O0nFI.Do0oo0",
@@ -2825,13 +2915,13 @@
       {
         "name": "◆REVENGE2oPR4",
         "trip": "◆REVENGE2oPR4",
-        "money": 350,
+        "money": 1350,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
         "fish": 0,
         "mine": 1,
-        "hunt": 1,
+        "hunt": 2,
         "title": "",
         "stockAssets": 0,
         "level": 0,
@@ -2865,7 +2955,7 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 350
+        "totalAssets": 1350
       },
       {
         "name": "◆O0nFI.Do0oo0",
@@ -2917,13 +3007,13 @@
       {
         "name": "◆REVENGE2oPR4",
         "trip": "◆REVENGE2oPR4",
-        "money": 350,
+        "money": 1350,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
         "fish": 0,
         "mine": 1,
-        "hunt": 1,
+        "hunt": 2,
         "title": "",
         "stockAssets": 0,
         "level": 0,
@@ -2957,7 +3047,7 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 350
+        "totalAssets": 1350
       },
       {
         "name": "◆O0nFI.Do0oo0",
@@ -3009,13 +3099,13 @@
       {
         "name": "◆REVENGE2oPR4",
         "trip": "◆REVENGE2oPR4",
-        "money": 350,
+        "money": 1350,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
         "fish": 0,
         "mine": 1,
-        "hunt": 1,
+        "hunt": 2,
         "title": "",
         "stockAssets": 0,
         "level": 0,
@@ -3049,7 +3139,7 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 350
+        "totalAssets": 1350
       },
       {
         "name": "◆O0nFI.Do0oo0",
@@ -3101,13 +3191,13 @@
       {
         "name": "◆REVENGE2oPR4",
         "trip": "◆REVENGE2oPR4",
-        "money": 350,
+        "money": 1350,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
         "fish": 0,
         "mine": 1,
-        "hunt": 1,
+        "hunt": 2,
         "title": "",
         "stockAssets": 0,
         "level": 0,
@@ -3141,7 +3231,7 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 350
+        "totalAssets": 1350
       },
       {
         "name": "◆O0nFI.Do0oo0",
@@ -3193,13 +3283,13 @@
       {
         "name": "◆REVENGE2oPR4",
         "trip": "◆REVENGE2oPR4",
-        "money": 350,
+        "money": 1350,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
         "fish": 0,
         "mine": 1,
-        "hunt": 1,
+        "hunt": 2,
         "title": "",
         "stockAssets": 0,
         "level": 0,
@@ -3233,7 +3323,7 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 350
+        "totalAssets": 1350
       },
       {
         "name": "◆O0nFI.Do0oo0",
@@ -3285,13 +3375,13 @@
       {
         "name": "◆REVENGE2oPR4",
         "trip": "◆REVENGE2oPR4",
-        "money": 350,
+        "money": 1350,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
         "fish": 0,
         "mine": 1,
-        "hunt": 1,
+        "hunt": 2,
         "title": "",
         "stockAssets": 0,
         "level": 0,
@@ -3325,7 +3415,7 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 350
+        "totalAssets": 1350
       },
       {
         "name": "◆O0nFI.Do0oo0",
@@ -3377,13 +3467,13 @@
       {
         "name": "◆REVENGE2oPR4",
         "trip": "◆REVENGE2oPR4",
-        "money": 350,
+        "money": 1350,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
         "fish": 0,
         "mine": 1,
-        "hunt": 1,
+        "hunt": 2,
         "title": "",
         "stockAssets": 0,
         "level": 0,
@@ -3417,7 +3507,7 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 350
+        "totalAssets": 1350
       },
       {
         "name": "◆O0nFI.Do0oo0",
@@ -3469,13 +3559,13 @@
       {
         "name": "◆REVENGE2oPR4",
         "trip": "◆REVENGE2oPR4",
-        "money": 350,
+        "money": 1350,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
         "fish": 0,
         "mine": 1,
-        "hunt": 1,
+        "hunt": 2,
         "title": "",
         "stockAssets": 0,
         "level": 0,
@@ -3509,7 +3599,7 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 350
+        "totalAssets": 1350
       },
       {
         "name": "◆O0nFI.Do0oo0",
@@ -3561,13 +3651,13 @@
       {
         "name": "◆REVENGE2oPR4",
         "trip": "◆REVENGE2oPR4",
-        "money": 350,
+        "money": 1350,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
         "fish": 0,
         "mine": 1,
-        "hunt": 1,
+        "hunt": 2,
         "title": "",
         "stockAssets": 0,
         "level": 0,
@@ -3601,7 +3691,7 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 350
+        "totalAssets": 1350
       },
       {
         "name": "◆O0nFI.Do0oo0",
@@ -3653,13 +3743,13 @@
       {
         "name": "◆REVENGE2oPR4",
         "trip": "◆REVENGE2oPR4",
-        "money": 350,
+        "money": 1350,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
         "fish": 0,
         "mine": 1,
-        "hunt": 1,
+        "hunt": 2,
         "title": "",
         "stockAssets": 0,
         "level": 0,
@@ -3693,7 +3783,7 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 350
+        "totalAssets": 1350
       },
       {
         "name": "◆O0nFI.Do0oo0",
@@ -3745,13 +3835,13 @@
       {
         "name": "◆REVENGE2oPR4",
         "trip": "◆REVENGE2oPR4",
-        "money": 350,
+        "money": 1350,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
         "fish": 0,
         "mine": 1,
-        "hunt": 1,
+        "hunt": 2,
         "title": "",
         "stockAssets": 0,
         "level": 0,
@@ -3785,7 +3875,7 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 350
+        "totalAssets": 1350
       },
       {
         "name": "◆O0nFI.Do0oo0",
@@ -3837,13 +3927,13 @@
       {
         "name": "◆REVENGE2oPR4",
         "trip": "◆REVENGE2oPR4",
-        "money": 350,
+        "money": 1350,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
         "fish": 0,
         "mine": 1,
-        "hunt": 1,
+        "hunt": 2,
         "title": "",
         "stockAssets": 0,
         "level": 0,
@@ -3877,7 +3967,7 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 350
+        "totalAssets": 1350
       },
       {
         "name": "◆O0nFI.Do0oo0",
@@ -3929,13 +4019,13 @@
       {
         "name": "◆REVENGE2oPR4",
         "trip": "◆REVENGE2oPR4",
-        "money": 350,
+        "money": 1350,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
         "fish": 0,
         "mine": 1,
-        "hunt": 1,
+        "hunt": 2,
         "title": "",
         "stockAssets": 0,
         "level": 0,
@@ -3969,7 +4059,7 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 350
+        "totalAssets": 1350
       },
       {
         "name": "◆O0nFI.Do0oo0",
@@ -4021,13 +4111,13 @@
       {
         "name": "◆REVENGE2oPR4",
         "trip": "◆REVENGE2oPR4",
-        "money": 350,
+        "money": 1350,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
         "fish": 0,
         "mine": 1,
-        "hunt": 1,
+        "hunt": 2,
         "title": "",
         "stockAssets": 0,
         "level": 0,
@@ -4061,7 +4151,7 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 350
+        "totalAssets": 1350
       },
       {
         "name": "◆O0nFI.Do0oo0",
@@ -4158,13 +4248,13 @@
       {
         "name": "◆REVENGE2oPR4",
         "trip": "◆REVENGE2oPR4",
-        "money": 350,
+        "money": 1350,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
         "fish": 0,
         "mine": 1,
-        "hunt": 1,
+        "hunt": 2,
         "title": "",
         "stockAssets": 0,
         "level": 0,
@@ -4198,20 +4288,20 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 350
+        "totalAssets": 1350
       }
     ],
     "debt": [
       {
         "name": "◆REVENGE2oPR4",
         "trip": "◆REVENGE2oPR4",
-        "money": 350,
+        "money": 1350,
         "bank": 0,
         "loan": 0,
         "prestige": 0,
         "fish": 0,
         "mine": 1,
-        "hunt": 1,
+        "hunt": 2,
         "title": "",
         "stockAssets": 0,
         "level": 0,
@@ -4245,7 +4335,7 @@
         "kenoWins": 0,
         "pokerGames": 0,
         "pokerWins": 0,
-        "totalAssets": 350
+        "totalAssets": 1350
       },
       {
         "name": "◆O0nFI.Do0oo0",
