@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 09:46:40",
+  "updated": "2026-12-28 09:47:13",
   "users": [
     {
       "name": "◆O0nFI.Do0oo0",
@@ -48,26 +48,6 @@
     }
   ],
   "stockRankingHistory": [
-    {
-      "time": 1798410914,
-      "updated": "2026-12-28 07:35:14",
-      "rows": []
-    },
-    {
-      "time": 1798410914,
-      "updated": "2026-12-28 07:35:14",
-      "rows": []
-    },
-    {
-      "time": 1798410947,
-      "updated": "2026-12-28 07:35:47",
-      "rows": []
-    },
-    {
-      "time": 1798410947,
-      "updated": "2026-12-28 07:35:47",
-      "rows": []
-    },
     {
       "time": 1798410979,
       "updated": "2026-12-28 07:36:19",
@@ -1414,6 +1394,58 @@
     {
       "time": 1798418800,
       "updated": "2026-12-28 09:46:40",
+      "rows": [
+        {
+          "uid": "◆O0nFI.Do0oo0|◆O0nFI.Do0oo0",
+          "name": "◆O0nFI.Do0oo0",
+          "trip": "◆O0nFI.Do0oo0",
+          "label": "◆O0nFI.Do0oo0：◆O0nFI.Do0oo0",
+          "stockAssets": 0
+        }
+      ]
+    },
+    {
+      "time": 1798418830,
+      "updated": "2026-12-28 09:47:10",
+      "rows": [
+        {
+          "uid": "◆O0nFI.Do0oo0|◆O0nFI.Do0oo0",
+          "name": "◆O0nFI.Do0oo0",
+          "trip": "◆O0nFI.Do0oo0",
+          "label": "◆O0nFI.Do0oo0：◆O0nFI.Do0oo0",
+          "stockAssets": 0
+        }
+      ]
+    },
+    {
+      "time": 1798418833,
+      "updated": "2026-12-28 09:47:13",
+      "rows": [
+        {
+          "uid": "◆O0nFI.Do0oo0|◆O0nFI.Do0oo0",
+          "name": "◆O0nFI.Do0oo0",
+          "trip": "◆O0nFI.Do0oo0",
+          "label": "◆O0nFI.Do0oo0：◆O0nFI.Do0oo0",
+          "stockAssets": 0
+        }
+      ]
+    },
+    {
+      "time": 1798418833,
+      "updated": "2026-12-28 09:47:13",
+      "rows": [
+        {
+          "uid": "◆O0nFI.Do0oo0|◆O0nFI.Do0oo0",
+          "name": "◆O0nFI.Do0oo0",
+          "trip": "◆O0nFI.Do0oo0",
+          "label": "◆O0nFI.Do0oo0：◆O0nFI.Do0oo0",
+          "stockAssets": 0
+        }
+      ]
+    },
+    {
+      "time": 1798418833,
+      "updated": "2026-12-28 09:47:13",
       "rows": [
         {
           "uid": "◆O0nFI.Do0oo0|◆O0nFI.Do0oo0",
