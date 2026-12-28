@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 10:21:36",
+  "updated": "2026-12-28 10:22:09",
   "users": [
     {
       "name": "◆REVENGE2oPR4",
@@ -93,32 +93,6 @@
     }
   ],
   "stockRankingHistory": [
-    {
-      "time": 1798418278,
-      "updated": "2026-12-28 09:37:58",
-      "rows": [
-        {
-          "uid": "◆O0nFI.Do0oo0|◆O0nFI.Do0oo0",
-          "name": "◆O0nFI.Do0oo0",
-          "trip": "◆O0nFI.Do0oo0",
-          "label": "◆O0nFI.Do0oo0：◆O0nFI.Do0oo0",
-          "stockAssets": 0
-        }
-      ]
-    },
-    {
-      "time": 1798418311,
-      "updated": "2026-12-28 09:38:31",
-      "rows": [
-        {
-          "uid": "◆O0nFI.Do0oo0|◆O0nFI.Do0oo0",
-          "name": "◆O0nFI.Do0oo0",
-          "trip": "◆O0nFI.Do0oo0",
-          "label": "◆O0nFI.Do0oo0：◆O0nFI.Do0oo0",
-          "stockAssets": 0
-        }
-      ]
-    },
     {
       "time": 1798418311,
       "updated": "2026-12-28 09:38:31",
@@ -3719,6 +3693,46 @@
     {
       "time": 1798420896,
       "updated": "2026-12-28 10:21:36",
+      "rows": [
+        {
+          "uid": "◆REVENGE2oPR4|◆REVENGE2oPR4",
+          "name": "◆REVENGE2oPR4",
+          "trip": "◆REVENGE2oPR4",
+          "label": "◆REVENGE2oPR4：◆REVENGE2oPR4",
+          "stockAssets": 0
+        },
+        {
+          "uid": "◆O0nFI.Do0oo0|◆O0nFI.Do0oo0",
+          "name": "◆O0nFI.Do0oo0",
+          "trip": "◆O0nFI.Do0oo0",
+          "label": "◆O0nFI.Do0oo0：◆O0nFI.Do0oo0",
+          "stockAssets": 0
+        }
+      ]
+    },
+    {
+      "time": 1798420929,
+      "updated": "2026-12-28 10:22:09",
+      "rows": [
+        {
+          "uid": "◆REVENGE2oPR4|◆REVENGE2oPR4",
+          "name": "◆REVENGE2oPR4",
+          "trip": "◆REVENGE2oPR4",
+          "label": "◆REVENGE2oPR4：◆REVENGE2oPR4",
+          "stockAssets": 0
+        },
+        {
+          "uid": "◆O0nFI.Do0oo0|◆O0nFI.Do0oo0",
+          "name": "◆O0nFI.Do0oo0",
+          "trip": "◆O0nFI.Do0oo0",
+          "label": "◆O0nFI.Do0oo0：◆O0nFI.Do0oo0",
+          "stockAssets": 0
+        }
+      ]
+    },
+    {
+      "time": 1798420929,
+      "updated": "2026-12-28 10:22:09",
       "rows": [
         {
           "uid": "◆REVENGE2oPR4|◆REVENGE2oPR4",
